@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">PopFlicks</string>
+    <string name="home_title">PopFlicks</string>
+    <string name="search_hint">Search movies...</string>
+    <string name="watchlist_title">My Watchlist</string>
+    <string name="movie_details">Movie Details</string>
+    <string name="retry">Retry</string>
+    <string name="check_settings">Check App Settings</string>
+    <string name="offline_banner">You\'re offline — showing cached results</string>
+    <string name="no_movies_found">No movies found.</string>
+    <string name="watchlist_empty">Your watchlist is empty. Start adding movies!</string>
+    <string name="overview">Overview</string>
+    <string name="top_cast">Top Cast</string>
+    <string name="similar_movies">Similar Movies</string>
+    <string name="search_results">Search Results</string>
+    <string name="unknown_error">An unknown error occurred</string>
+    <string name="back">Back</string>
+    <string name="clear">Clear</string>
+    <string name="watchlist">Watchlist</string>
+    <string name="error_no_internet">No internet connection. Please check your network and try again.</string>
+    <string name="error_timeout">The request timed out. Please try again.</string>
+    <string name="error_auth">Invalid API key. Please check your configuration.</string>
+    <string name="error_not_found">Content not found. It may have been removed.</string>
+    <string name="error_too_many_requests">Too many requests. Please wait a moment and try again.</string>
+    <string name="error_server">Server is having issues (%1$d). Try again later.</string>
+    <string name="error_unexpected">Unexpected error (%1$d). Please try again.</string>
+    <string name="error_unknown">Something went wrong: %1$s</string>
+    <string name="hour_abbr">h</string>
+    <string name="minute_abbr">m</string>
+    <string name="search_start">Search for your favorite movies</string>
+</resources>
